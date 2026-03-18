@@ -6,3 +6,4 @@ Paste it into your config.yml:
 ```yaml
 discord-webhook: "https://discord.com..."
 ```
+The plugin will automatically notify the channel whenever a player creates an elevator with 2 or more floors.
