@@ -1,17 +1,14 @@
-# 📖 Elevator Plugin Documentation
+# Welcome to the Elevator Wiki 🛗
 
-Welcome to the official documentation for the **Elevator Plugin v1.0**. Below you will find detailed information on how to configure and use all the features.
+This plugin provides a simple, efficient, and highly customizable elevator system for Minecraft **1.21.1**.
 
----
+### 🚀 Quick Navigation
+* [[Configuration]]: Learn how to set up blocks, sounds, and Discord Webhooks.
+* [[Permissions]]: Check out the commands and permission nodes.
+* [Spigot Material List](https://hub.spigotmc.org): Reference for block names.
 
-## 🏗 Block Configuration (`config.yml`)
-You can define multiple block types to function as elevators. Use the official [Spigot Material Names](https://hub.spigotmc.org).
-
-### Example:
-```yaml
-block-types:
-  - IRON_BLOCK
-  - GOLD_BLOCK
-  - DIAMOND_BLOCK
-```
-Note: Any block added here will be recognized by the system for jumping (up) and sneaking (down).
+### 🛠 Core Features
+* **Vertical Teleportation:** Jump to go up, Sneak to go down.
+* **Auto-Detection:** The plugin detects when an elevator is created and announces it.
+* **Discord Integration:** Real-time alerts via Webhooks.
+* **Dual Language:** Native support for English and Portuguese.
