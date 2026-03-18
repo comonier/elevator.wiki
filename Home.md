@@ -13,3 +13,5 @@ block-types:
   - IRON_BLOCK
   - GOLD_BLOCK
   - DIAMOND_BLOCK
+```
+Note: Any block added here will be recognized by the system for jumping (up) and sneaking (down).
